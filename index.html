@@ -9,7 +9,7 @@
 <link rel="apple-touch-icon" href="bae.png">
 <meta property="og:title" content="릴레이쓱쓱">
 <meta property="og:description" content="친구들과 이어 그리고 맞히는 교실 그림 게임">
-<meta property="og:image" content="https://baet0426.github.io/togetherdraw2/og.png?v=2">
+<meta property="og:image" content="https://baet0426.github.io/togetherdraw2/og.png?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
@@ -634,7 +634,7 @@ function drawModal(){
  let h='';
  if(M.t==='wait')h=`<h2>자리 없는 학생이 ${M.n}명 있어요</h2><p>그대로 시작하면 이 친구들은 이번 판을 구경해요.</p><div class="row"><button class="btn w" data-a="mclose">자리 정해 주기</button><button class="btn g" data-a="force">그대로 시작</button></div>`;
  else if(M.t==='teacher')h=`<img src="${CRAYON}" alt="" style="width:110px;margin:0 auto"><h2>선생님인가요?</h2><p>방은 선생님이 만들어요.<br>학생은 방 코드를 넣고 <b>입장</b>을 눌러 주세요.</p><div class="row"><button class="btn w" data-a="mclose">아니요, 학생이에요</button><button class="btn g" data-a="createyes">네, 선생님이에요</button></div>`;
- else if(M.t==='code')h=`<p style="margin:0;font-size:26px;color:var(--soft)">방 코드</p><div style="font-size:min(30vw,260px);line-height:1;letter-spacing:.08em;color:var(--dark)">${esc(code)}</div><p style="margin:0;font-size:24px">baet0426.github.io/togetherdraw2 에서 입장해요</p><button class="btn w" data-a="mclose">닫기</button>`;
+ else if(M.t==='code')h=`<p style="margin:0;font-size:26px;color:var(--soft)">방 코드</p><div style="font-size:min(30vw,260px);line-height:1;letter-spacing:.08em;color:var(--dark)">${esc(code)}</div><button class="btn w" data-a="mclose">닫기</button>`;
  else if(M.t==='end')h=`<h2>수업을 끝낼까요?</h2><p>방, 학생 목록, 점수, 그림, 직접 입력한 제시어가 모두 지워져요.</p><div class="row"><button class="btn w" data-a="mclose">취소</button><button class="btn r" data-a="endyes">수업 종료</button></div>`;
  else if(M.t==='play'){const s=imgsOf(M.g),k=M.k,m=ms()[M.g]||[];
   if(!s.length)h='<h2>그림이 없어요</h2><button class="btn w sm" data-a="mclose">닫기</button>';
